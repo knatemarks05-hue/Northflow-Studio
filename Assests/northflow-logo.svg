@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="40" viewBox="0 0 180 40">
+  <defs>
+    <linearGradient id="flow-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3A7BD5"/>
+      <stop offset="100%" stop-color="#00D2FF"/>
+    </linearGradient>
+  </defs>
+  <path d="M10 20 C20 10, 40 30, 60 20 S100 10, 120 20"
+        stroke="url(#flow-gradient)"
+        stroke-width="3" fill="none" stroke-linecap="round"/>
+  <text x="65" y="25" font-family="sans-serif" font-size="16" fill="#1F2933">
+    Northflow Studio
+  </text>
+</svg>
